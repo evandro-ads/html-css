@@ -3,20 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Posicionamento</title>
+    <title>Fundo fixo de tela</title>
     <style>
         body {
             height: 100vh;
             min-height: 100vh;
-            background-color: black;
+            /*background-color: black;
             background-image: url('imagem/wallpaper002.jpg');
             background-position: center center;
-            background-repeat: repeat-y;
+            background-repeat: no-repeat;
             background-size: cover;
+            background-attachment: fixed;
+        
+        /* shorthand - background
+           color > image > position > reapeat > [size] > attachment
+        */ 
+            background: black url('imagem/wallpaper002.jpg') center center no-repeat fixed;
+            background-size: cover;
+            
         }
         main {
             background-color: white;
-            width: 500px;
+            max-width: 400px;
             padding: 10px;
             margin: auto;
             border: 1px solid darkblue;
@@ -27,7 +35,9 @@
 <body>
     <main>
         <h1>Teste de imagem de fundo</h1>
-        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eos tempora vitae ad accusantium minus perferendis ratione quidem tenetur aut iste quia non officia eum ut saepe expedita impedit, consequatur vero. Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, quos numquam! Velit itaque repellat voluptatum deserunt quisquam excepturi fugit ipsam cum corporis eveniet perferendis cupiditate ab, aliquid minima facilis illo! Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae inventore deleniti quia unde minima labore sit atque pariatur, possimus earum perferendis temporibus, nobis laborum eveniet magnam voluptates ducimus itaque aperiam. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Hic saepe neque ducimus, magni repudiandae repellat in adipisci perferendis quod, maxime, delectus nisi placeat dolor dignissimos sequi impedit repellendus labore consectetur? Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore architecto sint deleniti iusto, pariatur quod ad at molestias unde facere consequatur sunt excepturi accusantium. Aliquam quasi optio dolorum earum explicabo. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illum possimus blanditiis odit, adipisci impedit deleniti inventore corrupti nam a quisquam voluptatibus tempora quis aliquid earum tenetur, maxime perspiciatis, obcaecati unde. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Inventore fuga assumenda voluptas, praesentium consequatur dicta debitis. Voluptas, dolorum ab consequatur consequuntur sed ipsam nulla ex, veritatis enim saepe provident minus. Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis architecto, neque explicabo dicta, voluptates commodi totam eaque dolorum error dolores ipsum voluptatibus, corporis tenetur consequatur doloribus nemo odio placeat quisquam. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Et nulla aliquam exercitationem ad voluptate quibusdam, est, dicta ipsam autem, amet vel accusamus nostrum mollitia ratione sunt ipsum repudiandae recusandae accusantium. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eum dolores minus expedita, asperiores nemo consequuntur, atque non nesciunt unde recusandae ad, labore aperiam exercitationem illum libero. Officiis quam consequuntur ad? Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt iusto provident, officia voluptatibus earum quam fugiat unde delectus tenetur sit eos molestiae libero repudiandae rem eius optio neque facere a. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iste eum optio, impedit voluptatem eius, eaque omnis animi hic vel quas, quaerat cumque doloribus beatae nisi modi exercitationem ducimus voluptatibus. Aperiam? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam, enim atque obcaecati cumque quasi consequuntur nesciunt nobis sequi repudiandae dicta a ipsam optio eligendi repellat numquam animi nostrum laborum esse! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam aperiam eum blanditiis excepturi molestias eveniet asperiores recusandae voluptate nam corporis eaque voluptatibus suscipit soluta dolores, quia nihil doloremque reiciendis maiores!</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eos tempora vitae ad accusantium minus perferendis ratione quidem tenetur aut iste quia non officia eum ut saepe expedita impedit, consequatur vero. Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, quos numquam! Velit itaque repellat voluptatum deserunt quisquam excepturi fugit ipsam cum corporis eveniet perferendis cupiditate ab, aliquid minima facilis illo! Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae inventore deleniti quia unde minima labore sit atque pariatur, possimus earum perferendis temporibus, nobis laborum eveniet magnam voluptates ducimus itaque aperiam. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Hic saepe neque ducimus, magni repudiandae repellat in adipisci perferendis quod, maxime, delectus nisi placeat dolor dignissimos sequi impedit repellendus labore consectetur? Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore architecto sint deleniti iusto, pariatur quod ad at molestias unde facere consequatur sunt excepturi accusantium. Aliquam quasi optio dolorum earum explicabo. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illum possimus blanditiis odit, adipisci impedit deleniti inventore corrupti nam a quisquam voluptatibus tempora quis aliquid earum tenetur, maxime perspiciatis, obcaecati unde. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Inventore fuga assumenda voluptas, praesentium consequatur dicta debitis. Voluptas, dolorum ab consequatur consequuntur sed ipsam nulla ex, veritatis enim saepe provident minus. Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis architecto, neque explicabo dicta, voluptates commodi totam eaque dolorum error dolores ipsum voluptatibus, corporis tenetur consequatur doloribus nemo odio placeat quisquam. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Et nulla aliquam exercitationem ad voluptate quibusdam, est, dicta ipsam autem, amet vel accusamus nostrum mollitia ratione sunt ipsum repudiandae recusandae accusantium. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eum dolores minus expedita, asperiores nemo consequuntur, atque non nesciunt unde recusandae ad, labore aperiam exercitationem illum libero. Officiis quam consequuntur ad? Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt iusto provident, officia voluptatibus earum quam fugiat unde delectus tenetur sit eos molestiae libero repudiandae rem eius optio neque facere a. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iste eum optio, impedit voluptatem eius, eaque omnis animi hic vel quas, quaerat cumque doloribus beatae nisi modi exercitationem ducimus voluptatibus. Aperiam? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam, enim atque obcaecati cumque quasi consequuntur nesciunt nobis sequi repudiandae dicta a ipsam optio eligendi repellat numquam animi nostrum laborum esse! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam aperiam eum blanditiis excepturi molestias eveniet asperiores recusandae voluptate nam corporis eaque voluptatibus suscipit soluta dolores, quia nihil doloremque reiciendis maiores! Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni animi tempore, dolor voluptatem earum hic harum in libero eligendi voluptatibus aperiam iusto vitae autem itaque saepe beatae, possimus aspernatur et.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur commodi qui voluptatum ullam eos, officia esse hic quam illo accusantium veniam quo unde voluptatibus ducimus officiis? Voluptate quisquam rerum nihil!
+        </p>
     </main>
 </body>
 </html>
