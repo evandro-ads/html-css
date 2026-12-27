@@ -12,6 +12,7 @@
         table { 
             width: 500px;
             border-collapse: collapse;
+            position: relative;
         }
         
         td, th {
@@ -19,11 +20,38 @@
             padding: 10px;
         } 
 
+        caption {
+            font-size: 1.5em;
+            font-weight: bold;
+            background-color: lightgray;
+        }
+
         thead, tfoot {
             background-color: gray;
             color: white;
         }
 
+        thead > tr > th {
+            position: sticky;
+            top: -1px; /*(0%) */
+            background-color: gray;
+        }
+
+        tbody > tr:nth-child(2n) {
+            background-color: lightgray;
+        }
+
+        /*
+
+        tbody > tr:nth-child(odd) { (2n-1)
+            background-color: lightgray;
+        }
+
+        tbody > tr:nth-child(even) { (2n)
+            background-color: lightgray;
+        }
+        */
+        
         td.num {
             text-align: right;
         }
@@ -33,17 +61,21 @@
     <h1>Uso de Tabelas Grandes</h1>
     <!--
         ANATOMIA PARA TABELAS GRANDES TABLE 
+        caption
         THEAD (TR,TD,TH)
         TBODY (TR,TD,TH)
         TFOOT (TR,TD,TH)
     -->
         <table>
+            <caption>População Unidades Federativas</caption>
+            
             <thead>
                <tr>
-                <th>Estado</th>
-                <th>População</th>
+                <th scope="col">Estado</th>
+                <th scope="col" style="width: 50px;">População</th>
                </tr>
             </thead>
+            
             <tbody>
                 <tr>
                     <td>São Paulo</td>
@@ -181,9 +213,15 @@
                    
             </tbody>
             <tfoot>
-                   <th>Total de Habitantes</th>
+                   <th scope="row">Total de Habitantes</th>
                    <td class="num"><strong>214 211 951</strong></td>
             </tfoot>
         </table>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque laudantium, non ullam aperiam eius hic adipisci, ad tempora quisquam culpa libero quaerat deserunt repudiandae earum numquam recusandae optio quibusdam laboriosam. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo dolorem sunt vero beatae repellendus corporis, explicabo assumenda maxime quas neque, expedita laborum, excepturi quia consequatur veniam eveniet provident ratione eum?</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt quidem dolorem esse iusto! Quae fugit animi, quis soluta reprehenderit voluptate perspiciatis. Saepe ab maiores odit aspernatur similique cumque, velit labore?Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid, minima accusamus, accusantium doloremque nisi ipsam aut tempora odio possimus modi iste. Ut, quaerat suscipit alias sapiente nisi aperiam. Dolorem, doloribus!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error reprehenderit et neque distinctio consequuntur aspernatur illum laboriosam odit, ipsam voluptatum. Consectetur earum vel provident suscipit consequuntur expedita nulla enim placeat!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem eos alias blanditiis perspiciatis obcaecati possimus, rerum eligendi rem, laborum eaque atque aspernatur dolor tempore totam aut consequatur. Laborum, adipisci Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magnam, adipisci. Doloribus ratione dolor tempora temporibus. Praesentium minima voluptates, delectus ipsum architecto, similique tenetur, odit aut incidunt neque quidem eius atque! Lorem ipsum dolor sit amet consectetur adipisicing elit. A maiores excepturi eum, fuga quae unde commodi ipsam beatae iure nostrum velit possimus sed rem! Accusantium impedit cupiditate magnam facilis aliquam. </p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente a molestiae tempore maiores dolorum aliquid! Ad tempore libero dignissimos in asperiores rem commodi, omnis nihil eius, recusandae, earum sint tempora. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia dicta, nisi distinctio quos cupiditate autem repellendus eligendi fugiat magni eaque quam suscipit dolorem error reprehenderit quidem labore aliquam fugit omnis? Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur assumenda nostrum inventore at, labore sapiente, praesentium cupiditate asperiores beatae quo animi, modi reprehenderit expedita placeat repellendus sed vero. Vitae, molestias! Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores labore eveniet enim, molestias, quam aspernatur incidunt placeat alias, error provident tempore odit modi veritatis adipisci ratione temporibus. Ad, similique alias?</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Suscipit saepe sequi dignissimos doloribus sint voluptates! Minus incidunt molestias dolores maxime, odit tenetur sapiente cumque. Itaque iusto deleniti modi officiis totam! Lorem ipsum dolor sit amet consectetur adipisicing elit. At eveniet aliquam omnis neque, debitis molestias similique qui consequatur ea reiciendis error cum eaque optio iusto dolor nihil doloremque ad corrupti! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Accusantium iste iusto magni, aperiam excepturi, beatae architecto, fuga odio asperiores sequi vitae neque dolore ut nam quia doloremque non corporis totam.</p>
   </body>
 </html>
